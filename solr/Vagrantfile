@@ -5,6 +5,7 @@ VAGRANTFILE_API_VERSION = "2"
 
 Vagrant.configure(VAGRANTFILE_API_VERSION) do |config|
   config.vm.box = "bento/ubuntu-24.04"
+  config.vm.box_architecture = "arm64"
   config.vm.network "private_network", ip: "192.168.56.66"
   config.vm.hostname = "solr.test"
   config.ssh.insert_key = false
